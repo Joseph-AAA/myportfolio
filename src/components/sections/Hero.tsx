@@ -130,7 +130,7 @@ useEffect(() => {
                   />
                 </Link>
                 <a
-                  href="/Joseph - (Frontend & Full-Stack Developer).pdf"
+                  href="/Joseph - (Frontend & Full-Stack Developer) Updated.pdf"
                   download="Joseph-Frontend & Full-Stack Developer (Resume).pdf"
                   className="group inline-flex items-center gap-2.5
                             rounded-lg border border-cyan-400/40
