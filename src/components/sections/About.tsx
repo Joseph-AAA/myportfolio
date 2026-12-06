@@ -57,7 +57,7 @@ export default function About() {
           >
            <div className="mx-auto w-full max-w-md">
                 <Image
-                  src="/images/JosephAAAAA.png"
+                  src="/images/JosephAAAA.png"
                   alt="Joseph - Frontend Developer"
                   width={500}
                   height={730}
