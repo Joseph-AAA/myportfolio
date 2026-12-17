@@ -6,6 +6,7 @@ import CursorParticles from "@/components/effects/CursorParticles";
 
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://myportfolio-dun-kappa-70.vercel.app"),
   title: "Joseph | Frontend & Full-Stack Developer",
   description:
     "Portfolio of Joseph, a Frontend and Full-Stack Developer building modern web applications with React, Next.js, TypeScript, Node.js, Express.js, PostgreSQL, and Prisma.",
